@@ -83,5 +83,5 @@ The raw data (pre-split) is also provided.
 
 ## Citation
 Cite the work as follows:
-```
-```
+
+Koppens, T. and Borg, C. (2026). Miktub: A Manuscript Dataset of Historical Maltese for Handwritten Text Recognition. In The Proceedings of The Fourth Workshop on Language Technologies for Historical and Ancient Languages (LT4HALA 2026).
